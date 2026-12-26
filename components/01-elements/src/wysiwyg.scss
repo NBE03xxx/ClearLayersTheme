@@ -30,3 +30,16 @@
 @use '../../00-base/src/sizes';
 @use '../../00-base/src/spacing';
 @use '../../00-base/src/typography';
+
+/* Keep article editing readable at every viewport width. */
+h2:is(.node-blog-edit-form .field--name-field-content *) {
+  font-size: 28px;
+}
+
+h3:is(.node-blog-edit-form .field--name-field-content *) {
+  font-size: 24px;
+}
+
+h4:is(.node-blog-edit-form .field--name-field-content *) {
+  font-size: 20px;
+}
