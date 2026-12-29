@@ -117,7 +117,7 @@ vendor/bin/drush en canvas taxonomy views -y
 
 ## 記事編集画面の見出し
 
-既存のブログ記事（`blog`）を編集するとき、本文（`field_content`）の CKEditor 5 では画面幅にかかわらず H2 を28px、H3 を24px、H4 を20pxで表示します。公開画面では従来どおり画面幅に合わせて文字サイズが変わります。[適用範囲と確認方法](docs/article-editing.md#記事本文の見出しサイズ)
+ブログ記事（`blog`）を新規作成・編集するとき、本文（`field_content`）の CKEditor 5 では画面幅にかかわらず H2 を28px、H3 を24px、H4 を20pxで表示します。公開画面では従来どおり画面幅に合わせて文字サイズが変わります。[適用範囲と確認方法](docs/article-editing.md#記事本文の見出しサイズ)
 
 ## Gin のメディアプレビュー補正と更新時の扱い
 

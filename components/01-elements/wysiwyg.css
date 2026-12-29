@@ -863,14 +863,17 @@
 }
 
 /* Keep article editing readable at every viewport width. */
+.ck-content h2:is(.node-blog-form .field--name-field-content *),
 .ck-content h2:is(.node-blog-edit-form .field--name-field-content *) {
   font-size: 28px;
 }
 
+.ck-content h3:is(.node-blog-form .field--name-field-content *),
 .ck-content h3:is(.node-blog-edit-form .field--name-field-content *) {
   font-size: 24px;
 }
 
+.ck-content h4:is(.node-blog-form .field--name-field-content *),
 .ck-content h4:is(.node-blog-edit-form .field--name-field-content *) {
   font-size: 20px;
 }
