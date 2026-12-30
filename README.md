@@ -5,7 +5,7 @@ Drupal 11 用の、半透明のパネル・柔らかなぼかし・重なりに�
 ![Clear Layers：青を最前面に重ねた５色の背景](images/theme-preview-five-colors.png)
 
 - 機械名: `clear_layers`
-- バージョン: [v1.2.5](docs/releases/v1.2.5.md)
+- バージョン: [v1.2.6](docs/releases/v1.2.6.md)
 - 検証環境: Drupal 11.5.1 / Canvas 1.14.2
 - 親テーマ: なし（`base theme: false`）
 
@@ -14,7 +14,7 @@ Drupal 11 用の、半透明のパネル・柔らかなぼかし・重なりに�
 | 利用状況 | 進む先 |
 | --- | --- |
 | Clear Layers を初めて適用する | 下記の [インストール](#インストール)と [Canvas 初期構成](#新規サイトの-canvas-初期構成) |
-| v1.2.0〜v1.2.4 から更新する | [v1.2.5 の更新手順・リリースノート](docs/releases/v1.2.5.md) |
+| v1.2.0〜v1.2.5 から更新する | [v1.2.6 の更新手順・リリースノート](docs/releases/v1.2.6.md) |
 | Clear Layers の v1.1.5以前の旧バージョンを使用中 | [v1.1.5以前からの更新](#v115以前の旧バージョンから更新する場合) |
 | Byte・Mercury など別テーマで作った Canvas 構成がある | [別テーマからの移行ガイド](docs/migration.md) |
 
@@ -113,7 +113,11 @@ vendor/bin/drush en canvas taxonomy views -y
 
 既存サイトの保存済み設定は、テーマの更新だけでは上書きしません。ブランディングの新設定が未保存の場合は、従来の幅・配置を維持します。詳細は [配色・背景・ロゴ・ブランディングの設定](docs/theme-settings.md)を参照してください。
 
-テーマファイルを更新した後は、Drupalプロジェクト直下で `vendor/bin/drush cr` を実行して、更新されたCSS・JavaScriptを配信するためのキャッシュを再構築してください。詳しくは [v1.2.5 の更新手順](docs/releases/v1.2.5.md)を参照してください。
+テーマファイルを更新した後は、Drupalプロジェクト直下で `vendor/bin/drush cr` を実行して、更新されたCSS・JavaScriptを配信するためのキャッシュを再構築してください。詳しくは [v1.2.6 の更新手順](docs/releases/v1.2.6.md)を参照してください。
+
+## 記事編集画面の段落間隔
+
+ブログ記事の新規作成・編集時に、本文欄で Enter を押して次の段落を始めると、段落の間に 0.5em の余白が入ります。Shift＋Enter で同じ段落内を改行するときは通常の行間です。[段落と改行の見分け方](docs/article-editing.md#段落と改行の見分け方)
 
 ## 記事編集画面の見出し
 

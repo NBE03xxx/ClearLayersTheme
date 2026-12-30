@@ -1,22 +1,7 @@
-//
-// WYSIWYG
-//
-// This file is used to scope styles to CKEditor 5.
-// Any other file imported here will be postprocessed and scoped
-// with the .ck-content class. See tools/postcss.config.cjs
-// for more information and configuration options.
-//
-//
-// - 01 - Imports
-//
-
-//------------------------------------
-//  01 - Imports
-//------------------------------------
-
+// PostCSS scopes these imports to CKEditor 5 via .ck-content.
 @use './reset';
 @use './forms';
-@use './headings.scss';
+@use './headings';
 @use './layout';
 @use './links';
 @use './lists';
@@ -31,18 +16,26 @@
 @use '../../00-base/src/spacing';
 @use '../../00-base/src/typography';
 
+$body-field: '.field--name-field-content';
+
 /* Keep article editing readable at every viewport width. */
-h2:is(.node-blog-form .field--name-field-content *),
-h2:is(.node-blog-edit-form .field--name-field-content *) {
+h2:is(.node-blog-form #{$body-field} *),
+h2:is(.node-blog-edit-form #{$body-field} *) {
   font-size: 28px;
 }
 
-h3:is(.node-blog-form .field--name-field-content *),
-h3:is(.node-blog-edit-form .field--name-field-content *) {
+h3:is(.node-blog-form #{$body-field} *),
+h3:is(.node-blog-edit-form #{$body-field} *) {
   font-size: 24px;
 }
 
-h4:is(.node-blog-form .field--name-field-content *),
-h4:is(.node-blog-edit-form .field--name-field-content *) {
+h4:is(.node-blog-form #{$body-field} *),
+h4:is(.node-blog-edit-form #{$body-field} *) {
   font-size: 20px;
+}
+
+// PostCSS maps :root to the editable .ck-content element.
+:root:is(.node-blog-form #{$body-field} *) > p + p,
+:root:is(.node-blog-edit-form #{$body-field} *) > p + p {
+  margin-block-start: 0.5em;
 }
